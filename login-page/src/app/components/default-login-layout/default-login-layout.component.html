@@ -1,0 +1,28 @@
+<main>
+  <section class="form-section">
+    <img width="150px" src="/assets/svg/logo.svg" />
+    <h2>{{ title }}</h2>
+    <ng-content></ng-content>
+    <div class="btn-wrapper">
+      <button
+        class="btn-primary"
+        (click)="submit()"
+        [disabled]="disablePrimaryBtn"
+      >
+        {{ primaryButtonText }}
+      </button>
+      <div class="divider">
+        <div></div>
+        <span>or</span>
+        <div></div>
+      </div>
+      <button class="btn-secondary" (click)="navigate()">
+        {{ secondaryButtonText }}
+      </button>
+    </div>
+  </section>
+  <section class="main-section">
+    <h1>You Should, BeArt!</h1>
+    <img width="35%" src="/assets/svg/main-ilustration.svg" />
+  </section>
+</main>

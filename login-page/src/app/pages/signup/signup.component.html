@@ -1,0 +1,47 @@
+<app-default-login-layout
+  title="Sign in and start your journey!"
+  primaryButtonText="SignUp Now"
+  secondaryButtonText="Login Now"
+  (submit)="submit()"
+  (navigate)="navigate()"
+  [disablePrimaryBtn]="!signupForm.valid"
+>
+  <form [formGroup]="signupForm">
+    <app-primary-input
+      formControlName="name"
+      type="text"
+      inputName="name"
+      placeholder="John Doe"
+      label="Your Name"
+    >
+      <img src="/assets/svg/email.svg" alt="" />
+    </app-primary-input>
+    <app-primary-input
+      formControlName="email"
+      type="email"
+      inputName="email"
+      placeholder="johndoe@email.com"
+      label="Email Address"
+    >
+      <img src="/assets/svg/email.svg" alt="" />
+    </app-primary-input>
+    <app-primary-input
+      formControlName="password"
+      type="password"
+      inputName="password"
+      placeholder="••••••••"
+      label="Password"
+    >
+      <img src="/assets/svg/pass.svg" alt="" />
+    </app-primary-input>
+    <app-primary-input
+      formControlName="passwordConfirm"
+      type="password"
+      inputName="confirmPassword"
+      placeholder="••••••••"
+      label="Confirm your Password"
+    >
+      <img src="/assets/svg/pass.svg" alt="" />
+    </app-primary-input>
+  </form>
+</app-default-login-layout>
